@@ -1,0 +1,13 @@
+ASSIGNMENT 8 - START HERE
+
+1. Open index.html in Chrome. Click Assignment 8 dashboard.
+2. Test the chatbot by typing Change background to blue and pressing Send.
+3. The chatbot is a LOCAL RULE-BASED PROTOTYPE, not connected to generative AI. This does not fully meet a strict AI-powered requirement.
+4. Upload index.html, assignment7.html, assignment8.html and any existing results/ images to your GitHub Pages repository. Do not overwrite or delete existing results accidentally.
+5. Test the public GitHub Pages URL in an incognito window.
+6. Use Assignment8_Written_Answers.pdf or .docx for the separate five-question PDF task.
+7. Use Assignment8_Project_Report.pdf or .docx as a draft for the website submission; replace expected results with real test outcomes.
+8. Record the demonstration video yourself, following the script in the report.
+9. Check with your professor whether the website task and written questions are separate Canvas submissions.
+
+NOT INCLUDED: real generative AI service connection, live security logs, recorded video, public GitHub deployment, actual measured test outcomes, and missing Assignment 7 charts.
